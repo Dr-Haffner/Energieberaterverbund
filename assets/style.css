@@ -471,3 +471,12 @@ section.cta.container p {
 }
 button.btn { font: inherit; font-weight: 700; border: 0; cursor: pointer; }
 .hero-grid h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); line-height: 1.2; }
+
+/* ===== Referenzen mit Foto (ergänzt 29.11.2026) ===== */
+.ref-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.ref-card { margin: 0; padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.ref-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0; border-bottom: 1px solid #1f2747; }
+.ref-card .ref-body { padding: .75rem 1rem 1rem; }
+.ref-card h3 { margin: 0 0 .4rem; font-size: 1.1rem; }
+.ref-card ul { margin: .25rem 0 0; padding-left: 1.2rem; }
+.ref-tag { display: inline-block; font-size: .8rem; font-weight: 700; color: #04110a; background: var(--accent); border-radius: .35rem; padding: .1rem .45rem; margin-bottom: .4rem; }
