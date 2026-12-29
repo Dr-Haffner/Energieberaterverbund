@@ -62,6 +62,22 @@
     "addressRegion": "Baden-Württemberg",
     "addressCountry": "DE"
   },
+  "subOrganization": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.energieberaterverbund.de/energieberater-lampertheim.html#standort",
+    "name": "Energieberatung Dr. Haffner & Jost",
+    "url": "https://www.energieberaterverbund.de/energieberater-lampertheim.html",
+    "image": "https://www.energieberaterverbund.de/assets/img/og-image.jpg",
+    "telephone": "+49 176 30159823",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Irena-Sendler-Straße 17a",
+      "addressLocality": "Lampertheim",
+      "postalCode": "68623",
+      "addressRegion": "Hessen",
+      "addressCountry": "DE"
+    }
+  },
   "areaServed": [
     { "@type": "AdministrativeArea", "name": "Hockenheim" },
     { "@type": "AdministrativeArea", "name": "Heppenheim" },
@@ -97,7 +113,7 @@
     box-shadow: 0 2px 0 rgba(0,0,0,.15);
     transition: transform .06s ease, box-shadow .2s ease, filter .2s ease;
     background: var(--card); /* nutzt exakt die Kartenfarbe */
-    border: 1px solid #1f2747; /* wie Kartenrand */
+    border: 1px solid var(--fg); /* wie Kartenrand */
   }
   .btn-google-review.card.card--button:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(0,0,0,.22); filter: brightness(1.08); }
   .btn-google-review.card.card--button:active { transform: translateY(0); box-shadow: 0 2px 0 rgba(0,0,0,.15); }
@@ -312,6 +328,8 @@ Eine qualifizierte Energieberatung hilft dabei, die passende Heiztechnik auszuw�
 </div>
 </div>
   <div class="container">
+    <p class="footer-regions">Büros: Ayrton-Senna Straße 7, 68766 Hockenheim · Irena-Sendler-Straße 17a, 68623 Lampertheim</p>
+    <p class="footer-regions">Leistungen: <a href="foerdermittel.html">Förderung und iSFP</a> · <a href="ratgeber-waermepumpe-altbau-heizlast.html">Heizlast</a> · <a href="beispielobjekte.html#ref-waermebruecken">Wärmebrücken</a> · <a href="thermografie.html">Thermografie</a></p>
     <p class="footer-regions">Einsatzgebiet: <a href="energieberater-hockenheim.html">Hockenheim</a> · <a href="energieberater-mannheim.html">Mannheim</a> · <a href="energieberater-lampertheim.html">Lampertheim</a> · <a href="energieberater-rhein-neckar-kreis.html">Rhein-Neckar-Kreis</a></p>
   </div>
 </footer>
