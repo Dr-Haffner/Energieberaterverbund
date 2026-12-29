@@ -47,6 +47,22 @@
     "addressRegion": "Baden-Württemberg",
     "addressCountry": "DE"
   },
+  "subOrganization": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.energieberaterverbund.de/energieberater-lampertheim.html#standort",
+    "name": "Energieberatung Dr. Haffner & Jost",
+    "url": "https://www.energieberaterverbund.de/energieberater-lampertheim.html",
+    "image": "https://www.energieberaterverbund.de/assets/img/og-image.jpg",
+    "telephone": "+49 176 30159823",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Irena-Sendler-Straße 17a",
+      "addressLocality": "Lampertheim",
+      "postalCode": "68623",
+      "addressRegion": "Hessen",
+      "addressCountry": "DE"
+    }
+  },
   "areaServed": [
     {
       "@type": "City",
@@ -135,12 +151,17 @@
         <a class="btn secondary" href="tel:+4962059039787">Anrufen: 06205 9039787</a>
       </p>
     </div>
+    <figure class="hero-bild">
+      <img src="assets/img/titelbild-saniertes-wohnhaus.jpg" width="1200" height="900" fetchpriority="high"
+           alt="Saniertes Wohnhaus mit heller Fassade, Photovoltaik auf dem Dach und Wärmepumpe neben dem Haus">
+      <figcaption>Symbolbild, mit KI erstellt</figcaption>
+    </figure>
     <aside class="card hero-subsidy" aria-label="Zuschuss zur Energieberatung">
       <h2>So viel übernimmt der Staat</h2>
       <p class="big-number">50&nbsp;%</p>
       <p>des Beratungshonorars für Energieberatung und iSFP, höchstens <strong>650&nbsp;€</strong> beim Ein- und Zweifamilienhaus und <strong>850&nbsp;€</strong> ab drei Wohneinheiten.</p>
       <p class="small">Beispiel: Bei 1.300&nbsp;€ Honorar zahlt das BAFA 650&nbsp;€, Ihr Eigenanteil liegt bei 650&nbsp;€. Ihr Honorar nennen wir Ihnen im Angebot nach dem Erstgespräch.</p>
-      <p class="small">Der Antrag muss vor Beginn der Beratung gestellt werden. Die Förderrichtlinie ist bis 31.12.2026 befristet; ob und wie es danach weitergeht, ist noch offen. Ein Rechtsanspruch besteht nicht, über die Bewilligung entscheidet das BAFA. <a href="foerdermittel.html">Alle Förderprogramme</a></p>
+      <p class="small">Der Antrag muss vor Beginn der Beratung gestellt werden. Die Förderung läuft 2027 mit gleichen Höchstbeträgen weiter (neue Richtlinie EBWN, befristet bis 31.12.2027). Bei Anträgen ab dem 01.01.2027 darf die Beratung erst nach der Bewilligung beginnen. Ein Rechtsanspruch besteht nicht, über die Bewilligung entscheidet das BAFA. <a href="foerdermittel.html">Alle Förderprogramme</a></p>
     </aside>
   </div>
 </section>
@@ -171,6 +192,7 @@
       <label><input type="checkbox" name="vorhaben" value="Dämmung / Fenster / Dach"> Dämmung, Fenster, Dach</label>
       <label><input type="checkbox" name="vorhaben" value="Heizlastberechnung"> Heizlastberechnung</label>
       <label><input type="checkbox" name="vorhaben" value="Fördermittel-Check"> Fördermittel-Check</label>
+      <label><input type="checkbox" name="vorhaben" value="Thermografie"> Thermografie</label>
       <label><input type="checkbox" name="vorhaben" value="Sonstiges"> Sonstiges</label>
     </fieldset>
     <fieldset>
@@ -225,6 +247,11 @@
       <p><a href="ratgeber-waermepumpe-altbau-heizlast.html">Ratgeber: Wärmepumpe im Altbau</a></p>
     </div>
     <div class="card">
+      <h3>Thermografie &amp; Wärmebrücken</h3>
+      <p>Wärmebilder zeigen, wo Ihr Haus heute Wärme verliert. Simulationen zeigen, wie gut die Anschlüsse nach der Sanierung funktionieren.</p>
+      <p><a href="thermografie.html">Thermografie</a> · <a href="beispielobjekte.html#ref-waermebruecken">Beispiele Wärmebrücken</a></p>
+    </div>
+    <div class="card">
       <h3>Förderung &amp; Begleitung</h3>
       <p>Fördermix aus BAFA und KfW, Unterstützung bei den Anträgen, Begleitung von der Planung bis zur Umsetzung.</p>
       <p><a href="ablauf-faq.html">Ablauf &amp; häufige Fragen</a></p>
@@ -236,9 +263,9 @@
   <h2 id="regionen-title">Energieberatung in Ihrer Region</h2>
   <p>Die Rechtslage unterscheidet sich je nach Ort: In Baden-Württemberg gilt beim Heizungstausch zusätzlich das Erneuerbare-Wärme-Gesetz des Landes, in Hessen nicht. Wir kennen die Regeln vor Ort.</p>
   <div class="region-grid">
-    <a class="card region-card" href="energieberater-hockenheim.html"><strong>Hockenheim</strong><span>Unser Bürostandort</span></a>
-    <a class="card region-card" href="energieberater-mannheim.html"><strong>Mannheim</strong><span>Wärmeplan, Fernwärme, Gasnetz</span></a>
-    <a class="card region-card" href="energieberater-lampertheim.html"><strong>Lampertheim</strong><span>Hessisches Recht, Wärmeplanung Bergstraße</span></a>
+    <a class="card region-card" href="energieberater-hockenheim.html"><strong>Hockenheim</strong><span>Bürostandort in Baden-Württemberg</span></a>
+    <a class="card region-card" href="energieberater-mannheim.html"><strong>Mannheim</strong><span>Projekte, Wärmeplan, Fernwärme, Gasnetz</span></a>
+    <a class="card region-card" href="energieberater-lampertheim.html"><strong>Lampertheim</strong><span>Bürostandort in Hessen, Projekte und Wärmeplanung</span></a>
     <a class="card region-card" href="energieberater-rhein-neckar-kreis.html"><strong>Rhein-Neckar-Kreis</strong><span>Schwetzingen, Walldorf, Wiesloch u. a.</span></a>
   </div>
   <p class="small">Außerdem beraten wir u.&nbsp;a. in Heidelberg, Speyer und Heppenheim.</p>
@@ -254,7 +281,7 @@
     </div>
     <div class="card">
       <h3>Neue Förderbedingungen seit 21.07.2026</h3>
-      <p>Weniger förderfähige Kosten bei der Heizungsförderung, iSFP-Bonus erst ab mindestens 30.000&nbsp;€ förderfähigen Kosten. Ab 01.02.2027 sinkt die Heizungsförderung weiter; die Förderrichtlinie für die Energieberatung ist bis 31.12.2026 befristet.</p>
+      <p>Weniger förderfähige Kosten bei der Heizungsförderung, iSFP-Bonus erst ab mindestens 30.000&nbsp;€ förderfähigen Kosten. Ab 01.02.2027 sinkt die Heizungsförderung weiter; die Förderung der Energieberatung läuft 2027 unter der neuen Richtlinie EBWN weiter.</p>
       <p><a href="foerdermittel.html">Aktuelle Förderprogramme</a></p>
     </div>
   </div>
@@ -284,6 +311,8 @@
     </div>
   </div>
   <div class="container">
+    <p class="footer-regions">Büros: Ayrton-Senna Straße 7, 68766 Hockenheim · Irena-Sendler-Straße 17a, 68623 Lampertheim</p>
+    <p class="footer-regions">Leistungen: <a href="foerdermittel.html">Förderung und iSFP</a> · <a href="ratgeber-waermepumpe-altbau-heizlast.html">Heizlast</a> · <a href="beispielobjekte.html#ref-waermebruecken">Wärmebrücken</a> · <a href="thermografie.html">Thermografie</a></p>
     <p class="footer-regions">Einsatzgebiet: <a href="energieberater-hockenheim.html">Hockenheim</a> · <a href="energieberater-mannheim.html">Mannheim</a> · <a href="energieberater-lampertheim.html">Lampertheim</a> · <a href="energieberater-rhein-neckar-kreis.html">Rhein-Neckar-Kreis</a></p>
   </div>
 </footer>
