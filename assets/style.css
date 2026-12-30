@@ -413,6 +413,19 @@ section.cta.container p {
   cursor: pointer;
 }
 .cookie-btn:hover, .cookie-btn:focus-visible { background: var(--mint-stark); outline: 2px solid var(--accent); }
+.cookie-banner__details { margin: 0 0 .75rem; font-size: .9rem; }
+.cookie-banner__details summary { cursor: pointer; text-decoration: underline; width: max-content; }
+.cookie-banner__details p { margin: .4rem 0 0; }
+/* Handy: kompakter Banner, Buttons nebeneinander (29.12.2026) */
+@media (max-width: 600px) {
+  .cookie-banner { padding: .6rem .85rem calc(.6rem + env(safe-area-inset-bottom)); }
+  .cookie-banner__inner { max-height: 60vh; overflow-y: auto; }
+  .cookie-banner__title { font-size: .95rem; margin-bottom: .15rem; }
+  .cookie-banner__text { font-size: .85rem; line-height: 1.4; margin-bottom: .4rem; }
+  .cookie-banner__details { font-size: .82rem; margin-bottom: .5rem; }
+  .cookie-banner__actions { flex-wrap: nowrap; gap: .5rem; }
+  .cookie-btn { flex: 1 1 0; min-width: 0; padding: .5rem .75rem; }
+}
 
 /* Hervorgehobener Abschnitt Widerspruchsrecht (Art. 21 DSGVO) */
 .notice-box {
