@@ -1,6 +1,6 @@
 /*
  * Einwilligungs-Banner (Cookie-Consent) – energieberaterverbund.de
- * Stand: 22.11.2026
+ * Stand: 29.12.2026 (Banner zweistufig, kompakter auf dem Handy)
  *
  * Funktionsweise:
  *  - Google Analytics 4 (gtag.js, geladen über www.googletagmanager.com) wird
@@ -125,17 +125,22 @@
     banner.setAttribute('role', 'dialog');
     banner.setAttribute('aria-live', 'polite');
     banner.setAttribute('aria-labelledby', 'cookie-banner-title');
+    // Zweistufig: kurze erste Ebene mit allen wesentlichen Angaben,
+    // ausführliche Informationen aufklappbar unter „Details“.
     banner.innerHTML =
       '<div class="cookie-banner__inner">' +
         '<p class="cookie-banner__title" id="cookie-banner-title"><strong>Datenschutz-Einstellungen</strong></p>' +
-        '<p class="cookie-banner__text">Wir möchten mit Ihrer Einwilligung <strong>Google Analytics</strong> ' +
-        '(Google Ireland Limited; Skript wird über den Google Tag Manager-Server geladen) einsetzen, um die Nutzung ' +
-        'unserer Website statistisch auszuwerten. Dabei werden Cookies auf Ihrem Endgerät gespeichert und Daten ' +
-        'ggf. auch in die USA übermittelt. Ohne Ihre Einwilligung wird Google Analytics nicht geladen. ' +
-        'Außerdem zeigen wir mit Ihrer Einwilligung einen Besucherzähler an (Dienst „Abacus“, abacus.jasoncameron.dev); ' +
-        'dabei wird Ihre IP-Adresse an den Betreiber übermittelt. ' +
-        'Sie können Ihre Entscheidung jederzeit über „Cookie-Einstellungen“ im Seitenfuß ändern. ' +
-        'Details: <a href="datenschutzerklaerung.html">Datenschutzerklärung</a> · <a href="impressum.html">Impressum</a></p>' +
+        '<p class="cookie-banner__text">Mit Ihrer Einwilligung nutzen wir <strong>Google Analytics</strong> für Besucherstatistiken ' +
+        '(Daten ggf. in die USA übermittelt) und einen <strong>Besucherzähler</strong>. ' +
+        'Ohne Einwilligung wird beides nicht geladen. Widerruf jederzeit über „Cookie-Einstellungen“ im Seitenfuß.</p>' +
+        '<details class="cookie-banner__details">' +
+          '<summary>Details</summary>' +
+          '<p>Google Analytics (Google Ireland Limited; Skript wird über den Google Tag Manager-Server geladen) ' +
+          'wertet die Nutzung unserer Website statistisch aus. Dabei werden Cookies auf Ihrem Endgerät gespeichert ' +
+          'und Daten ggf. auch in die USA übermittelt. Für den Besucherzähler (Dienst „Abacus“, abacus.jasoncameron.dev) ' +
+          'wird Ihre IP-Adresse an den Betreiber übermittelt. ' +
+          'Mehr dazu: <a href="datenschutzerklaerung.html">Datenschutzerklärung</a> · <a href="impressum.html">Impressum</a></p>' +
+        '</details>' +
         '<div class="cookie-banner__actions">' +
           '<button type="button" class="cookie-btn" data-consent="deny">Ablehnen</button>' +
           '<button type="button" class="cookie-btn" data-consent="accept">Akzeptieren</button>' +
